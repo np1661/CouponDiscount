@@ -1,0 +1,51 @@
+{
+  "info": {
+    "_postman_id": "0f036a32-e15e-40ef-aa15-214c2ab4b6cc",
+    "name": "Coupon Discount",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52049003",
+    "_collection_link": "https://go.postman.co/collection/52049003-0f036a32-e15e-40ef-aa15-214c2ab4b6cc?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Apply coupon",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "[\"LIMIT100\"]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/coupon/apply?orderId=5",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "coupon",
+            "apply"
+          ],
+          "query": [
+            {
+              "key": "orderId",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
